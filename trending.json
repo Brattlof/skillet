@@ -1,0 +1,984 @@
+{
+  "generated_at": "2026-12-05T10:54:10Z",
+  "trending": [
+    {
+      "source": "vercel-labs/skills",
+      "skill": "find-skills",
+      "name": "find-skills",
+      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable sk…",
+      "installs": 13403,
+      "stars": 42418,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "heygen-com/hyperframes",
+      "skill": "hyperframes",
+      "name": "hyperframes",
+      "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+      "installs": 11133,
+      "stars": 96031,
+      "audit": "warn"
+    },
+    {
+      "source": "heygen-com/hyperframes",
+      "skill": "media-use",
+      "name": "media-use",
+      "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be styl…",
+      "installs": 10892,
+      "stars": 96031,
+      "audit": "warn"
+    },
+    {
+      "source": "heygen-com/hyperframes",
+      "skill": "hyperframes-cli",
+      "name": "hyperframes-cli",
+      "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+      "installs": 10882,
+      "stars": 96031,
+      "audit": "warn"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "skill": "remotion-captions",
+      "name": "remotion-captions",
+      "description": "Transcribing, displaying and animating captions",
+      "installs": 8100,
+      "stars": 8792,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "skill": "remotion-create",
+      "name": "remotion-create",
+      "description": "Create a new Remotion video",
+      "installs": 8077,
+      "stars": 8792,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "skill": "remotion-studio",
+      "name": "remotion-studio",
+      "description": "Preview a Remotion video",
+      "installs": 7992,
+      "stars": 8792,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "mattpocock/skills",
+      "skill": "grilling",
+      "name": "grilling",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "installs": 5482,
+      "stars": 339961,
+      "audit": "warn"
+    },
+    {
+      "source": "mattpocock/skills",
+      "skill": "grill-me",
+      "name": "grill-me",
+      "description": "A relentless interview to sharpen a plan or design.",
+      "installs": 5094,
+      "stars": 339961,
+      "audit": "pass"
+    },
+    {
+      "source": "mattpocock/skills",
+      "skill": "grill-with-docs",
+      "name": "grill-with-docs",
+      "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+      "installs": 4084,
+      "stars": 339961,
+      "audit": "pass"
+    },
+    {
+      "source": "anthropics/skills",
+      "skill": "frontend-design",
+      "name": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "installs": 4035,
+      "stars": 204546,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "vercel-labs/agent-skills",
+      "skill": "web-design-guidelines",
+      "name": "web-design-guidelines",
+      "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+      "installs": 3608,
+      "stars": 35469,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "vercel-labs/agent-skills",
+      "skill": "vercel-react-best-practices",
+      "name": "vercel-react-best-practices",
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization…",
+      "installs": 2998,
+      "stars": 35469,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "microsoft/azure-skills",
+      "skill": "azure-ai",
+      "name": "azure-ai",
+      "description": "Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Content Safety, and OpenAI apps. WHEN: AI Search, vector search, hybrid search, semantic search, indexer, speech-to-text, text-to-speech, fast or batch transcription, Speech SDK logs, session I…",
+      "installs": 2928,
+      "stars": 1693,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "microsoft/azure-skills",
+      "skill": "azure-compliance",
+      "name": "azure-compliance",
+      "description": "Run Azure compliance and security audits with azqr plus Key Vault expiration checks. Covers best-practice assessment, resource review, policy/compliance validation, and security posture checks. WHEN: compliance scan, security audit, BEFORE running azqr (compliance cli tool), Azure best practices, K…",
+      "installs": 2928,
+      "stars": 1693,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "microsoft/azure-skills",
+      "skill": "azure-diagnostics",
+      "name": "azure-diagnostics",
+      "description": "Debug Azure production issues using AppLens, Azure Monitor, resource health, and safe triage, including evidence-only diagnosis without live access. WHEN: debug production issues, troubleshoot app service, app service high CPU, app service deployment failure, troubleshoot container apps, container …",
+      "installs": 2928,
+      "stars": 1693,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "emilkowalski/skills",
+      "skill": "emil-design-eng",
+      "name": "emil-design-eng",
+      "description": "This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great.",
+      "installs": 2735,
+      "stars": 62862,
+      "audit": "warn"
+    },
+    {
+      "source": "emilkowalski/skills",
+      "skill": "apple-design",
+      "name": "apple-design",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking,…",
+      "installs": 2515,
+      "stars": 62862,
+      "audit": "pass"
+    },
+    {
+      "source": "emilkowalski/skills",
+      "skill": "review-animations",
+      "name": "review-animations",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+      "installs": 2351,
+      "stars": 62862,
+      "audit": "pass"
+    },
+    {
+      "source": "google/agents-cli",
+      "skill": "google-agents-cli-publish",
+      "name": "google-agents-cli-publish",
+      "description": "This skill should be used when the user wants to \"publish an agent\", \"publish my ADK agent\", \"register an agent with Gemini\", \"publish to Gemini\" (formerly Gemini Enterprise), or needs guidance on the agents-cli publish gemini command. Also use when the user wants to \"manage agents in Agent Registr…",
+      "installs": 2098,
+      "stars": 6508,
+      "audit": "warn"
+    },
+    {
+      "source": "google/agents-cli",
+      "skill": "google-agents-cli-workflow",
+      "name": "google-agents-cli-workflow",
+      "description": "Plans and builds new agents with agents-cli, in ADK or a framework with an agents-cli extension. Use when the user wants to build a new agent, even with no framework named; add memory, document search, OAuth, human approval, moderation or a schedule to an agent; resume work from .agents-cli-spec.md…",
+      "installs": 2075,
+      "stars": 6508,
+      "audit": "warn"
+    },
+    {
+      "source": "google/agents-cli",
+      "skill": "google-agents-cli-eval",
+      "name": "google-agents-cli-eval",
+      "description": "Evaluates agents with agents-cli: eval cases, LLM-judge metrics, scores and the fix loop. Use when the user wants to evaluate or test the agent's answers, write eval cases, measure hallucination or tool use, compare runs after a change, make it cheaper or faster at the same quality, group failures,…",
+      "installs": 2074,
+      "stars": 6508,
+      "audit": "warn"
+    },
+    {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "skill": "ui-ux-pro-max",
+      "name": "ui-ux-pro-max",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. S…",
+      "installs": 1970,
+      "stars": 158989,
+      "audit": "warn"
+    },
+    {
+      "source": "nutlope/hallmark",
+      "skill": "hallmark",
+      "name": "hallmark",
+      "description": "Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in `/hallmark redesign \u003cpath\u003e`.",
+      "installs": 1881,
+      "stars": 67065,
+      "audit": "warn"
+    },
+    {
+      "source": "prisma/skills",
+      "skill": "prisma-client-api",
+      "name": "prisma-client-api",
+      "description": "Prisma Client API reference covering model queries, filters, operators, and client methods. Use when writing database queries, using CRUD operations, filtering data, or configuring Prisma Client. Triggers on \"prisma query\", \"findMany\", \"create\", \"update\", \"delete\", \"$transaction\".",
+      "installs": 1676,
+      "stars": 83,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "prisma/skills",
+      "skill": "prisma-database-setup",
+      "name": "prisma-database-setup",
+      "description": "Deprecated compatibility name for prisma-orm-setup. Use only when a user or existing integration explicitly invokes prisma-database-setup; otherwise select prisma-orm-setup.",
+      "installs": 1642,
+      "stars": 83,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "prisma/skills",
+      "skill": "prisma-postgres",
+      "name": "prisma-postgres",
+      "description": "Deprecated compatibility name for prisma-postgres-setup. Use only when a user or existing integration explicitly invokes prisma-postgres; otherwise select prisma-postgres-setup.",
+      "installs": 1635,
+      "stars": 83,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "vercel-labs/agent-skills",
+      "skill": "vercel-composition-patterns",
+      "name": "vercel-composition-patterns",
+      "installs": 1567,
+      "stars": 35469,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "juliusbrussee/caveman",
+      "skill": "caveman",
+      "name": "caveman",
+      "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
+      "installs": 1529,
+      "stars": 124994,
+      "audit": "pass"
+    },
+    {
+      "source": "shadcn-ui/ui",
+      "skill": "shadcn",
+      "name": "shadcn",
+      "description": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working with shadcn/ui, component registries, presets, --preset codes, or any project with …",
+      "installs": 1521,
+      "stars": 130003,
+      "audit": "warn"
+    },
+    {
+      "source": "obra/superpowers",
+      "skill": "systematic-debugging",
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "installs": 1355,
+      "stars": 333043,
+      "audit": "warn"
+    },
+    {
+      "source": "dietrichgebert/ponytail",
+      "skill": "ponytail",
+      "name": "ponytail",
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains ab…",
+      "installs": 1331,
+      "stars": 205100,
+      "audit": "pass"
+    },
+    {
+      "source": "cloudflare/security-audit-skill",
+      "skill": "security-audit",
+      "name": "security-audit",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comp…",
+      "installs": 1293,
+      "stars": 82423,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "higgsfield-ai/skills",
+      "skill": "higgsfield-generate",
+      "name": "higgsfield-generate",
+      "description": "Generate images/videos/3D assets/audio via Higgsfield AI. Defaults: GPT Image 2.6 for images, animated GIFs and SVG, Seedance 2.5 for video, Nano Banana 2 for cartoon characters, Marketing Studio for ads, Seed Audio 1.0 for audio. Use when: \"generate an image\", \"make a video\", \"animate this photo\",…",
+      "installs": 1286,
+      "stars": 2143,
+      "audit": "warn"
+    },
+    {
+      "source": "higgsfield-ai/skills",
+      "skill": "higgsfield-faceless-video",
+      "name": "higgsfield-faceless-video",
+      "description": "Create a finished faceless explainer, documentary, illustrated story or children's music video, or edit a previously created faceless video. Use when: \"make a faceless video\", \"create a narrated explainer\", \"make a children's song video\", \"edit this faceless video\". NOT for: a single silent clip, a…",
+      "installs": 1236,
+      "stars": 2143,
+      "audit": "pass"
+    },
+    {
+      "source": "higgsfield-ai/skills",
+      "skill": "higgsfield-product-photoshoot",
+      "name": "higgsfield-product-photoshoot",
+      "description": "Generate brand-quality product images through Higgsfield product-photoshoot prompt enhancement on GPT Image 2 / gpt_image_2. Entry point for professional brand/product visuals. Use when: \"product photo\", \"studio shot\", \"lifestyle image\", \"Pinterest pin\", \"hero/banner\", \"carousel\", \"ad creative\", \"M…",
+      "installs": 1234,
+      "stars": 2143,
+      "audit": "pass"
+    },
+    {
+      "source": "obra/superpowers",
+      "skill": "verification-before-completion",
+      "name": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "installs": 1220,
+      "stars": 333043,
+      "audit": "pass"
+    },
+    {
+      "source": "supabase/agent-skills",
+      "skill": "supabase-postgres-best-practices",
+      "name": "supabase-postgres-best-practices",
+      "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including choosing column types), schema design, migrations and declarative schema files, RL…",
+      "installs": 1207,
+      "stars": 3194,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "googlechrome/modern-web-guidance",
+      "skill": "modern-web-guidance",
+      "name": "modern-web-guidance",
+      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns. Trigger immediately for: modals/dialogs/popovers, tables, dark mode, anchor positioning, co…",
+      "installs": 1177,
+      "stars": 29160,
+      "audit": "warn"
+    },
+    {
+      "source": "coreyhaines31/marketingskills",
+      "skill": "copywriting",
+      "name": "copywriting",
+      "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim name…",
+      "installs": 1036,
+      "stars": 64459,
+      "audit": "pass"
+    },
+    {
+      "source": "obra/superpowers",
+      "skill": "writing-plans",
+      "name": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "installs": 1014,
+      "stars": 333043,
+      "audit": "pass"
+    },
+    {
+      "source": "coreyhaines31/marketingskills",
+      "skill": "seo-audit",
+      "name": "seo-audit",
+      "description": "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals, local SEO. Start here when someone just says their SEO is …",
+      "installs": 980,
+      "stars": 64459,
+      "audit": "warn"
+    },
+    {
+      "source": "juliusbrussee/caveman",
+      "skill": "caveman-commit",
+      "name": "caveman-commit",
+      "description": "Write a Conventional Commits message compressed to intent only. Use for \"write a commit\", \"commit message\", /commit or /caveman-commit.",
+      "installs": 969,
+      "stars": 124994,
+      "audit": "pass"
+    },
+    {
+      "source": "cloudflare/skills",
+      "skill": "workers-best-practices",
+      "name": "workers-best-practices",
+      "description": "Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers.",
+      "installs": 957,
+      "stars": 3602,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "juliusbrussee/caveman",
+      "skill": "caveman-compress",
+      "name": "caveman-compress",
+      "description": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to the configured model provider. Trigger: /caveman-compress.",
+      "installs": 955,
+      "stars": 124994,
+      "audit": "warn"
+    },
+    {
+      "source": "cloudflare/skills",
+      "skill": "wrangler",
+      "name": "wrangler",
+      "description": "Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. For new projects and projects without a Wrangler configuration file, use the cf CLI instead.",
+      "installs": 940,
+      "stars": 3602,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "anthropics/skills",
+      "skill": "webapp-testing",
+      "name": "webapp-testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "installs": 936,
+      "stars": 204546,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "dietrichgebert/ponytail",
+      "skill": "ponytail-review",
+      "name": "ponytail-review",
+      "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is explained in plain English. Use for \"review this\", \"code review\", \"review the las…",
+      "installs": 917,
+      "stars": 205100,
+      "audit": "pass"
+    },
+    {
+      "source": "cloudflare/skills",
+      "skill": "web-perf",
+      "name": "web-perf",
+      "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.",
+      "installs": 902,
+      "stars": 3602,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "101-skills/superpowers",
+      "skill": "agent-browser",
+      "name": "agent-browser",
+      "description": "Browser automation for AI agents via inference.sh. Navigate web pages, interact with elements using @e refs, take screenshots, record video. Capabilities: web scraping, form filling, clicking, typing, drag-drop, file upload, JavaScript execution. Use for: web automation, data extraction, testing, a…",
+      "installs": 882,
+      "stars": 39,
+      "audit": "warn"
+    }
+  ],
+  "hot": [
+    {
+      "source": "uxpilot-ai/frontend-design-skill",
+      "skill": "ui-design",
+      "name": "ui-design",
+      "description": "Design real UI screens before building them, then build them in the user's code. Use when someone asks to design, redesign or improve the look of a page, screen, landing page, dashboard, app or component, wants a frontend that does not look generic, or wants to see and edit the design before code i…",
+      "installs": 603,
+      "change": 600,
+      "stars": 210,
+      "audit": "warn"
+    },
+    {
+      "source": "obra/superpowers",
+      "skill": "using-superpowers",
+      "name": "using-superpowers",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+      "installs": 51,
+      "change": 21,
+      "stars": 333043,
+      "audit": "warn"
+    },
+    {
+      "source": "obra/superpowers",
+      "skill": "diagnosing-superpowers",
+      "name": "diagnosing-superpowers",
+      "description": "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" — or wants to build a bug report for the superpowers maintainers, for…",
+      "installs": 48,
+      "change": 20,
+      "stars": 333043,
+      "audit": "warn"
+    },
+    {
+      "source": "obra/superpowers",
+      "skill": "executing-plans",
+      "name": "executing-plans",
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+      "installs": 51,
+      "change": 19,
+      "stars": 333043,
+      "audit": "pass"
+    },
+    {
+      "source": "marycache/imozuru",
+      "skill": "imozuru",
+      "name": "imozuru",
+      "description": "知らない分野にキャッチアップするとき、汎用的な言葉から界隈の用語・中心の人・媒体（学会・雑誌・個人ブログ・動画・リポジトリ・一覧）を特定し、 引用・リンク・著者を芋づる式にたどって、目当ての原文（論文も個人の記事や動画の字幕も）を要約せずそのまま ~/research/{話題}/sources/ に保存する。 周ごとに map.md（用語・人・媒体・原文の一覧）を書き足し、調査の論点の全部に原文が付くか飽和したら止める。 見張りのモードでは、map.md の媒体（Qiita・Zenn のタグ、note、YouTube、ブログ、arXiv）の新着を RSS で引いて原文の冒頭つきで並べる。 以…",
+      "installs": 12,
+      "change": 12,
+      "stars": 1617,
+      "audit": "warn"
+    },
+    {
+      "source": "mchawa/eidos",
+      "skill": "eidos",
+      "name": "eidos",
+      "description": "Core workflow for repositories governed by Eidos living specs (eidos/). Load before editing code, tests, or specs, refactoring, adding features, onboarding repos, capturing team memory, or reviewing changes. Covers discovery (eidos context/index), Direct vs. Planned mode, specs, ops, memory, and ei…",
+      "installs": 9,
+      "change": 9,
+      "stars": 18,
+      "audit": "warn"
+    },
+    {
+      "source": "cursor/plugins",
+      "skill": "deslop",
+      "name": "deslop",
+      "description": "Remove AI-generated code slop and clean up code style",
+      "installs": 9,
+      "change": 6,
+      "stars": 21766,
+      "audit": "warn"
+    },
+    {
+      "source": "cursor/plugins",
+      "skill": "thermo-nuclear-code-quality-review",
+      "name": "thermo-nuclear-code-quality-review",
+      "description": "Run an extremely strict maintainability review for abstraction quality, giant files, and spaghetti-condition growth. Use for a thermo-nuclear code quality review, thermonuclear review, deep code quality audit, or especially harsh maintainability review.",
+      "installs": 10,
+      "change": 5,
+      "stars": 21766,
+      "audit": "pass"
+    },
+    {
+      "source": "kar2phi/video-lens",
+      "skill": "video-lens",
+      "name": "video-lens",
+      "description": "Fetch a YouTube transcript and generate an executive summary, key points, and timestamped topic list as a polished HTML report. Activate on YouTube URLs or requests like \"summarize this video\", \"what's this about\", \"give me the highlights\", \"TL;DR this\", \"digest this video\", \"watch this for me\", \"I…",
+      "installs": 5,
+      "change": 5,
+      "stars": 149,
+      "audit": "warn"
+    },
+    {
+      "source": "paramchoudhary/resumeskills",
+      "skill": "job-description-analyzer",
+      "name": "job-description-analyzer",
+      "description": "Analyze job postings, calculate match scores, identify gaps, and create application strategy",
+      "installs": 6,
+      "change": 4,
+      "stars": 3469,
+      "audit": "warn"
+    },
+    {
+      "source": "jackwener/opencli",
+      "skill": "opencli-adapter-author",
+      "name": "opencli-adapter-author",
+      "description": "Build or improve an OpenCLI JS adapter using observed site behavior, existing adapters and browser API evidence. For ad-hoc browser interaction, see opencli-browser.",
+      "installs": 5,
+      "change": 4,
+      "stars": 31688,
+      "audit": "pass"
+    },
+    {
+      "source": "majidmanzarpour/threejs-game-skills",
+      "skill": "threejs-gameplay-systems",
+      "name": "threejs-gameplay-systems",
+      "description": "Build and iterate playable Three.js game systems: starter scaffold, architecture, design briefs, core loops, level and encounter design, entities, input, camera, collision and physics, scoring, objectives, and kinesthetic game feel (hitstop, trauma shake, FOV punch, squash-stretch). Use for first p…",
+      "installs": 5,
+      "change": 4,
+      "stars": 3417,
+      "audit": "pass"
+    },
+    {
+      "source": "cursor/plugins",
+      "skill": "create-verification-skill",
+      "name": "create-verification-skill",
+      "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+      "installs": 5,
+      "change": 4,
+      "stars": 21766,
+      "audit": "warn"
+    },
+    {
+      "source": "jackwener/opencli",
+      "skill": "opencli-autofix",
+      "name": "opencli-autofix",
+      "description": "Automatically fix broken OpenCLI adapters when commands fail. Load this skill when an opencli command fails — it guides you through collecting a trace artifact, patching the adapter, retrying, and filing an upstream GitHub issue after a verified fix. Works with any AI agent.",
+      "installs": 5,
+      "change": 4,
+      "stars": 31688,
+      "audit": "warn"
+    },
+    {
+      "source": "majidmanzarpour/threejs-game-skills",
+      "skill": "threejs-qa-release",
+      "name": "threejs-qa-release",
+      "description": "Verify and release Three.js browser games: playtest QA, automated bot playtests, mobile and responsive checks, production builds, static-hosting base paths, debug gating, bundle review, screenshots, visual regression baselines, canvas-pixel inspection with measured metrics, and release risk reports.",
+      "installs": 5,
+      "change": 4,
+      "stars": 3417,
+      "audit": "pass"
+    },
+    {
+      "source": "majidmanzarpour/threejs-game-skills",
+      "skill": "threejs-debug-profiler",
+      "name": "threejs-debug-profiler",
+      "description": "Debug and profile Three.js browser games: blank canvases, HDR bloom NaN blackouts, composer/depth feedback bugs, render and runtime errors, asset and audio loading, animation/retargeting bugs, resize, mobile input, plus performance profiling of draw calls, triangles, textures, memory, shader/VFX/po…",
+      "installs": 5,
+      "change": 4,
+      "stars": 3417,
+      "audit": "pass"
+    },
+    {
+      "source": "remocn/remocn",
+      "skill": "setup",
+      "name": "setup",
+      "description": "Make a Remotion project ready for `npx shadcn add @remocn/\u003cname\u003e`: add the @remocn registry to components.json, the @/* path to tsconfig.json and the same alias to remotion.config.ts. Use before the first remocn component is installed into a project, or when shadcn add or the Remotion bundler can't…",
+      "installs": 5,
+      "change": 4,
+      "stars": 2103,
+      "audit": "warn"
+    },
+    {
+      "source": "remocn/remocn",
+      "skill": "changelog",
+      "name": "changelog",
+      "description": "Turn a release into a short changelog video with remocn: collect what changed from git tags, commits or merged pull requests, write it as a few human-readable lines, and build the video with the changelog archetype. Use when the user wants a release, version or \"what's new\" video for a repository.",
+      "installs": 5,
+      "change": 4,
+      "stars": 2103,
+      "audit": "warn"
+    },
+    {
+      "source": "remocn/remocn",
+      "skill": "video",
+      "name": "video",
+      "description": "Make a complete Remotion video from a short brief with remocn components: pick the archetype, plan a storyboard with frame budgets, install the components, compose the scenes, check the render and point to Remocn Studio for tuning and export. Use when the user asks for a whole video (product demo, …",
+      "installs": 5,
+      "change": 4,
+      "stars": 2103,
+      "audit": "warn"
+    },
+    {
+      "source": "apollographql/skills",
+      "skill": "graphql-schema",
+      "name": "graphql-schema",
+      "description": "Guide for designing and changing GraphQL schemas following industry best practices. Use this skill whenever you create or edit GraphQL SDL, such as a `schema.graphql` file or `typeDefs`, including when: (1) designing a new GraphQL schema or API, (2) adding or changing types, fields, arguments, muta…",
+      "installs": 4,
+      "change": 4,
+      "stars": 139,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "paramchoudhary/resumeskills",
+      "skill": "tech-resume-optimizer",
+      "name": "tech-resume-optimizer",
+      "description": "Optimize resumes for software engineering, PM, and technical roles",
+      "installs": 4,
+      "change": 4,
+      "stars": 3469,
+      "audit": "warn"
+    },
+    {
+      "source": "paramchoudhary/resumeskills",
+      "skill": "resume-tailor",
+      "name": "resume-tailor",
+      "description": "Customize resume for specific job postings while maintaining truthfulness",
+      "installs": 4,
+      "change": 4,
+      "stars": 3469,
+      "audit": "warn"
+    },
+    {
+      "source": "github/awesome-copilot",
+      "skill": "anti-ui-slop",
+      "name": "anti-ui-slop",
+      "description": "Stop coding agents from shipping generic UI. Use UIZZE's 800,000+ real web and iOS screens to build product-specific interfaces, define a design contract, cover required states, and run a hard finish gate. Use when designing, implementing, redesigning, critiquing, or pre-ship reviewing a web or iOS…",
+      "installs": 4,
+      "change": 4,
+      "stars": 41845,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "claude-office-skills/skills",
+      "skill": "html-slides",
+      "name": "html-slides",
+      "description": "\u003e",
+      "installs": 4,
+      "change": 4,
+      "stars": 604,
+      "audit": "pass"
+    },
+    {
+      "source": "apollographql/skills",
+      "skill": "apollo-server",
+      "name": "apollo-server",
+      "description": "Guide for building GraphQL servers with Apollo Server 5.x. Use this skill when: (1) setting up a new Apollo Server project, (2) writing resolvers or defining GraphQL schemas, (3) implementing authentication or authorization, (4) creating plugins or custom data sources, (5) troubleshooting Apollo Se…",
+      "installs": 4,
+      "change": 4,
+      "stars": 139,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "vincentwei1021/video-shotcraft",
+      "skill": "video-shotcraft",
+      "name": "video-shotcraft",
+      "installs": 12,
+      "change": 3,
+      "stars": 24977,
+      "audit": "warn"
+    },
+    {
+      "source": "xikhar/papercraft",
+      "skill": "papercraft",
+      "name": "papercraft",
+      "description": "Builds games, interactive scenes, web pages, animations and videos (any format: 16:9, a vertical 9:16 Reel, square, 4K) in a handcrafted pop-up book papercraft style, for any subject (a Mars base, a reef city, a village): printed cardstock pieces with thin cut edges that fold up on hinges from a pr…",
+      "installs": 10,
+      "change": 3,
+      "stars": 2949,
+      "audit": "pass"
+    },
+    {
+      "source": "jakubantalik/transitions.dev",
+      "skill": "transitions-polish",
+      "name": "transitions-polish",
+      "description": "Polish and refine existing motion against the transitions.dev motion-token scale — duration, distance, scale, blur, and easing — plus the rules for WHEN each token applies (open/close asymmetry, hover-in vs hover-out, stagger offsets, and intent delays). An add-on to the transitions-dev skill, focu…",
+      "installs": 7,
+      "change": 3,
+      "stars": 6710,
+      "audit": "pass"
+    },
+    {
+      "source": "jakubantalik/transitions.dev",
+      "skill": "transitions-ui-generation",
+      "name": "transitions-ui-generation",
+      "description": "Make any UI, headline or image appear as if an AI agent is generating it, or show an agent working on UI already on screen. Variants: ui (a dotted wireframe drawn from the element's own structure, then the real UI behind a scan line), generation (the same in finer dots, the UI fading straight in), …",
+      "installs": 6,
+      "change": 3,
+      "stars": 6710,
+      "audit": "warn"
+    },
+    {
+      "source": "jackwener/opencli",
+      "skill": "opencli-browser",
+      "name": "opencli-browser",
+      "description": "Drive Chrome with OpenCLI to inspect pages, interact with logged-in sites, capture API evidence, and manage native tabs, groups and windows. For reusable adapters, see opencli-adapter-author.",
+      "installs": 5,
+      "change": 3,
+      "stars": 31688,
+      "audit": "warn"
+    },
+    {
+      "source": "haydenbleasel/ultracite",
+      "skill": "ultracite",
+      "name": "ultracite",
+      "description": "Ultracite is a zero-config linting and formatting preset for JavaScript/TypeScript projects. Use when: (1) Setting up or initializing Ultracite in a project, or migrating its existing lint and format config onto Ultracite (ultracite init), (2) Running linting or formatting commands (check, fix, doc…",
+      "installs": 4,
+      "change": 3,
+      "stars": 3391,
+      "audit": "warn"
+    },
+    {
+      "source": "wshobson/agents",
+      "skill": "nextjs-app-router-patterns",
+      "name": "nextjs-app-router-patterns",
+      "description": "Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data fetching. Use when building Next.js applications, implementing SSR/SSG, or optimizing React Server Components.",
+      "installs": 4,
+      "change": 3,
+      "stars": 43231,
+      "audit": "pass"
+    },
+    {
+      "source": "elvarofficial/teardown",
+      "skill": "teardown",
+      "name": "teardown",
+      "description": "Build an interactive 3D simulator of a real machine or mechanism (an engine, a landing gear, a walking linkage, a pump, a gearbox) as one offline HTML page people can take apart, with live panels driven by the same model that moves the parts, a button for every subsystem, cutaways, camera views and…",
+      "installs": 4,
+      "change": 3,
+      "stars": 4679,
+      "audit": "warn"
+    },
+    {
+      "source": "uizze/uizze",
+      "skill": "anti-ui-slop",
+      "name": "anti-ui-slop",
+      "description": "Stop coding agents from shipping generic UI. Use UIZZE's 800,000+ real web and iOS screens to build product-specific interfaces, define a design contract, cover required states, and run a hard finish gate. Use when designing, implementing, redesigning, critiquing, or pre-ship reviewing a web or iOS…",
+      "installs": 3,
+      "change": 3,
+      "stars": 175,
+      "audit": "warn"
+    },
+    {
+      "source": "jakeschincariol/founder-skill",
+      "skill": "founder-marketing",
+      "name": "founder-marketing",
+      "description": "Your marketing director. Turns the buyer panel and the competitor map into positioning, the channels the target customer actually uses, a 30-day launch campaign with dated posts and ads, the first ten hooks, a budget split and the numbers to watch. Every message answers an objection real or simulat…",
+      "installs": 3,
+      "change": 3,
+      "stars": 5981,
+      "audit": "pass"
+    },
+    {
+      "source": "amelnagdy/delegate-skills",
+      "skill": "qoder-delegate",
+      "name": "qoder-delegate",
+      "description": "Delegate a coding task to the Qoder CLI (`qodercli`) as a background implementer, then review its diff and land it yourself. Use this whenever the user asks to have Qoder implement, fix, refactor, or run a queue of coding tasks while the orchestrator remains the reviewer. DO NOT USE for tasks small…",
+      "installs": 3,
+      "change": 3,
+      "stars": 2703,
+      "audit": "pass"
+    },
+    {
+      "source": "jakeschincariol/founder-skill",
+      "skill": "founder-ops",
+      "name": "founder-ops",
+      "description": "Your operations manager. Works out how the business actually runs on day one: suppliers and what they cost, who works when, the step-by-step routines for opening, serving or shipping and closing, the tools to run it, the licences and permits to check, and a risk register with what to do when each t…",
+      "installs": 3,
+      "change": 3,
+      "stars": 5981,
+      "audit": "pass"
+    },
+    {
+      "source": "jakeschincariol/founder-skill",
+      "skill": "founder-consumer",
+      "name": "founder-consumer",
+      "description": "The consumer panel. Spins up a swarm of buyer sub-agents (default 100, --quick for 20) trained on the user's target customer, each with a different income, age, buying behaviour and objection, shows every one the same pitch, and runs the business through 100 buyer scenarios to see who buys, who doe…",
+      "installs": 3,
+      "change": 3,
+      "stars": 5981,
+      "audit": "pass"
+    },
+    {
+      "source": "wshobson/agents",
+      "skill": "prompt-engineering-patterns",
+      "name": "prompt-engineering-patterns",
+      "description": "This skill should be used when the user asks to \"optimize a prompt\", \"improve prompt performance\", \"design a prompt template\", \"write better prompts\", \"debug prompt issues\", \"use chain-of-thought\", \"structured prompting\", \"few-shot prompting\", or wants to apply advanced prompt engineering patterns …",
+      "installs": 3,
+      "change": 3,
+      "stars": 43231,
+      "audit": "pass"
+    },
+    {
+      "source": "cloudflare/oxlint-config",
+      "skill": "migrate-oxlint-config",
+      "name": "migrate-oxlint-config",
+      "description": "Migrate an existing JavaScript or TypeScript project to @cloudflare/oxlint-config with a passing baseline and one reviewable commit per rule.",
+      "installs": 3,
+      "change": 3,
+      "stars": 379,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "prisma/skills",
+      "skill": "prisma-client-api",
+      "name": "prisma-client-api",
+      "description": "Prisma Client API reference covering model queries, filters, operators, and client methods. Use when writing database queries, using CRUD operations, filtering data, or configuring Prisma Client. Triggers on \"prisma query\", \"findMany\", \"create\", \"update\", \"delete\", \"$transaction\".",
+      "installs": 69,
+      "change": 2,
+      "stars": 83,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "prisma/skills",
+      "skill": "prisma-database-setup",
+      "name": "prisma-database-setup",
+      "description": "Deprecated compatibility name for prisma-orm-setup. Use only when a user or existing integration explicitly invokes prisma-database-setup; otherwise select prisma-orm-setup.",
+      "installs": 67,
+      "change": 2,
+      "stars": 83,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "google-gemini/demolab",
+      "skill": "gemini-frontend-design",
+      "name": "gemini-frontend-design",
+      "description": "Design and build polished websites and web apps tailored to the brief. Use when creating or redesigning web interfaces, covering layout, color, typography, custom imagery, and motion.",
+      "installs": 18,
+      "change": 2,
+      "stars": 4656,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "googlechrome/modern-web-guidance",
+      "skill": "chrome-extensions",
+      "name": "chrome-extensions",
+      "description": "Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, modify, debug, or understand Chrome browser extensions, add-ons, or anything involving the Chrome Extensions API. Trigger on mentions of: 'Chrome extension', 'browser extension', '…",
+      "installs": 9,
+      "change": 2,
+      "stars": 29160,
+      "audit": "warn"
+    },
+    {
+      "source": "google-gemini/gemini-skills",
+      "skill": "gemini-api-cli",
+      "name": "gemini-api-cli",
+      "description": "Call the Gemini API from the shell with gemini-api. Use for media generation (images, TTS, music, video), file and YouTube analysis, audio/video transcription, Deep Research, and sandboxed agents.",
+      "installs": 7,
+      "change": 2,
+      "stars": 5084,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "addyosmani/web-quality-skills",
+      "skill": "seo",
+      "name": "seo",
+      "description": "Optimize for search engine visibility and ranking. Use when asked to \"improve SEO\", \"optimize for search\", \"fix meta tags\", \"add structured data\", \"sitemap optimization\", or \"search engine optimization\".",
+      "installs": 6,
+      "change": 2,
+      "stars": 3173,
+      "audit": "warn"
+    },
+    {
+      "source": "googleworkspace/cli",
+      "skill": "gws-script",
+      "name": "gws-script",
+      "description": "Manage Google Apps Script projects.",
+      "installs": 6,
+      "change": 2,
+      "stars": 32641,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "miqdadbadjuber/anti-slop",
+      "skill": "antislop-pixel",
+      "name": "antislop-pixel",
+      "description": "Reproduce a web UI 1:1 (Reference Website) or extract a measured Design System spec (design.md) from Screenshots (single or multi-state), Live Links, or Screen Recordings. Runs Step 0 preflight readiness checks first, adapts keyframes to cover long scrolls cleanly, keeps debug artifacts in .antislo…",
+      "installs": 5,
+      "change": 2,
+      "stars": 10862,
+      "audit": "warn"
+    },
+    {
+      "source": "heygen-com/hyperframes",
+      "skill": "glass-shard-title",
+      "name": "glass-shard-title",
+      "description": "Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables.",
+      "installs": 5,
+      "change": 2,
+      "stars": 96031,
+      "audit": "pass"
+    },
+    {
+      "source": "miqdadbadjuber/anti-slop",
+      "skill": "antislop-human",
+      "name": "antislop-human",
+      "description": "Human and accessibility skill for antislop. Contrast, keyboard, focus, states, and interaction affordances for real people. Includes the contrast checker. Load with the core.",
+      "installs": 5,
+      "change": 2,
+      "stars": 10862,
+      "audit": "pass"
+    }
+  ]
+}

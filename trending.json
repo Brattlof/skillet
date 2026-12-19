@@ -1,0 +1,973 @@
+{
+  "generated_at": "2026-12-19T02:19:25Z",
+  "trending": [
+    {
+      "source": "uizze/uizze",
+      "skill": "uizze-ui",
+      "name": "uizze-ui",
+      "description": "The official Uizze skill for building and improving UI/UX. Work with your project's code and assets, and use uizze.com for real app examples, design systems, licensed fonts, icons and interaction resources.",
+      "installs": 11734,
+      "stars": 423,
+      "audit": "pass"
+    },
+    {
+      "source": "heygen-com/hyperframes",
+      "skill": "hyperframes",
+      "name": "hyperframes",
+      "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+      "installs": 9587,
+      "stars": 110185,
+      "audit": "warn"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "skill": "remotion-captions",
+      "name": "remotion-captions",
+      "description": "Transcribing, displaying and animating captions",
+      "installs": 6985,
+      "stars": 9748,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "skill": "remotion-create",
+      "name": "remotion-create",
+      "description": "Create a new Remotion video",
+      "installs": 6962,
+      "stars": 9748,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "remotion-dev/skills",
+      "skill": "remotion-studio",
+      "name": "remotion-studio",
+      "description": "Preview a Remotion video",
+      "installs": 6858,
+      "stars": 9748,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "mattpocock/skills",
+      "skill": "grilling",
+      "name": "grilling",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "installs": 5601,
+      "stars": 352095,
+      "audit": "warn"
+    },
+    {
+      "source": "mattpocock/skills",
+      "skill": "grill-me",
+      "name": "grill-me",
+      "description": "A relentless interview to sharpen a plan or design.",
+      "installs": 5169,
+      "stars": 352095,
+      "audit": "pass"
+    },
+    {
+      "source": "microsoft/azure-skills",
+      "skill": "azure-kusto",
+      "name": "azure-kusto",
+      "description": "Query and analyze data in Azure Data Explorer (Kusto/ADX) using KQL for log analytics, telemetry, and time series analysis. WHEN: KQL queries, Kusto database queries, Azure Data Explorer, ADX clusters, log analytics, time series data, IoT telemetry, anomaly detection.",
+      "installs": 4834,
+      "stars": 1720,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "microsoft/azure-skills",
+      "skill": "azure-validate",
+      "name": "azure-validate",
+      "description": "Pre-deployment validation for Azure readiness. Run deep checks on configuration, infrastructure (Bicep or Terraform), RBAC role assignments, managed identity permissions, and prerequisites before deploying. WHEN: validate my app, check deployment readiness, run preflight checks, verify configuratio…",
+      "installs": 4834,
+      "stars": 1720,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "microsoft/azure-skills",
+      "skill": "azure-diagnostics",
+      "name": "azure-diagnostics",
+      "description": "Debug Azure production issues using AppLens, Azure Monitor, resource health, and safe triage, including evidence-only diagnosis without live access. WHEN: debug production issues, troubleshoot app service, app service high CPU, app service deployment failure, troubleshoot container apps, container …",
+      "installs": 4834,
+      "stars": 1720,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "anthropics/skills",
+      "skill": "frontend-design",
+      "name": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "installs": 4687,
+      "stars": 209544,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "mattpocock/skills",
+      "skill": "grill-with-docs",
+      "name": "grill-with-docs",
+      "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+      "installs": 4324,
+      "stars": 352095,
+      "audit": "pass"
+    },
+    {
+      "source": "uizze/uizze",
+      "skill": "image-to-ui",
+      "name": "image-to-ui",
+      "description": "Recreate an image, screenshot, or mockup as a 1:1 UI implementation. Match the reference rather than redesigning it, then render and compare the result to correct visible differences.",
+      "installs": 4003,
+      "stars": 423,
+      "audit": "pass"
+    },
+    {
+      "source": "vercel-labs/agent-skills",
+      "skill": "web-design-guidelines",
+      "name": "web-design-guidelines",
+      "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+      "installs": 3713,
+      "stars": 36094,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "heygen-com/hyperframes",
+      "skill": "remotion-to-hyperframes",
+      "name": "remotion-to-hyperframes",
+      "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work mad…",
+      "installs": 3368,
+      "stars": 110185,
+      "audit": "warn"
+    },
+    {
+      "source": "heygen-com/hyperframes",
+      "skill": "slideshow",
+      "name": "slideshow",
+      "description": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person wants a deck or presentation rather than a rendered video.",
+      "installs": 3278,
+      "stars": 110185,
+      "audit": "warn"
+    },
+    {
+      "source": "emilkowalski/skills",
+      "skill": "emil-design-eng",
+      "name": "emil-design-eng",
+      "description": "This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great.",
+      "installs": 2908,
+      "stars": 66647,
+      "audit": "warn"
+    },
+    {
+      "source": "vercel-labs/agent-skills",
+      "skill": "vercel-react-best-practices",
+      "name": "vercel-react-best-practices",
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization…",
+      "installs": 2772,
+      "stars": 36094,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "lusor-ai/lusor",
+      "skill": "lusor",
+      "name": "lusor",
+      "description": "Use when the user asks to control their iPhone or Android phone, run a task in a mobile app, read or search data from a phone app, inspect a phone screen, check a phone's connection status, or connect a phone to Lusor. Picks the right lusor_* MCP tool across app data (lusor_map, lusor_scrape, lusor…",
+      "installs": 2644,
+      "stars": 264,
+      "audit": "warn"
+    },
+    {
+      "source": "lusor-ai/lusor",
+      "skill": "settings",
+      "name": "settings",
+      "description": "Navigate the phone's own Settings app on Android and iPhone. Use when the task asks to check or change Wi-Fi, Bluetooth, notifications, battery, storage, display, sound, accessibility or an app's permissions, or to read the phone's model, OS version or software update status.",
+      "installs": 2644,
+      "stars": 264,
+      "audit": "warn"
+    },
+    {
+      "source": "lusor-ai/lusor",
+      "skill": "uber",
+      "name": "uber",
+      "description": "Open the Uber ride app on Android and iPhone and check ride options, prices and trips. Use when the task involves looking up a ride price or arrival time, comparing ride types, or reading past trips, and to handle the sign-in screen Uber shows when no one is signed in.",
+      "installs": 2644,
+      "stars": 264,
+      "audit": "warn"
+    },
+    {
+      "source": "superagent-ai/skills",
+      "skill": "skill-security",
+      "name": "skill-security",
+      "description": "Audit an AI agent skill for security risks before installing or trusting it. Runs a deterministic scanner (regex patterns, Python AST analysis, source-to-sink taint tracking, and YARA signatures) and then reasons about intent — catching prompt injection, credential exfiltration, persistence, memory…",
+      "installs": 2585,
+      "stars": 81,
+      "audit": "warn"
+    },
+    {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "skill": "ui-ux-pro-max",
+      "name": "ui-ux-pro-max",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. S…",
+      "installs": 2498,
+      "stars": 165386,
+      "audit": "pass"
+    },
+    {
+      "source": "emilkowalski/skills",
+      "skill": "apple-design",
+      "name": "apple-design",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking,…",
+      "installs": 2102,
+      "stars": 66647,
+      "audit": "pass"
+    },
+    {
+      "source": "google/agents-cli",
+      "skill": "google-agents-cli-publish",
+      "name": "google-agents-cli-publish",
+      "description": "This skill should be used when the user wants to \"publish an agent\", \"publish my ADK agent\", \"register an agent with Gemini\", \"publish to Gemini\" (formerly Gemini Enterprise), or needs guidance on the agents-cli publish gemini command. Also use when the user wants to \"manage agents in Agent Registr…",
+      "installs": 1967,
+      "stars": 6603,
+      "audit": "warn"
+    },
+    {
+      "source": "emilkowalski/skills",
+      "skill": "animate",
+      "name": "animate",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something…",
+      "installs": 1947,
+      "stars": 66647,
+      "audit": "warn"
+    },
+    {
+      "source": "google/agents-cli",
+      "skill": "google-agents-cli-workflow",
+      "name": "google-agents-cli-workflow",
+      "description": "Plans and builds new agents with agents-cli, in ADK or a framework with an agents-cli extension. Use when the user wants to build a new agent, even with no framework named; add memory, document search, OAuth, human approval, moderation or a schedule to an agent; resume work from .agents-cli-spec.md…",
+      "installs": 1938,
+      "stars": 6603,
+      "audit": "warn"
+    },
+    {
+      "source": "google/agents-cli",
+      "skill": "google-agents-cli-eval",
+      "name": "google-agents-cli-eval",
+      "description": "Evaluates agents with agents-cli: eval cases, LLM-judge metrics, scores and the fix loop. Use when the user wants to evaluate or test the agent's answers, write eval cases, measure hallucination or tool use, compare runs after a change, make it cheaper or faster at the same quality, group failures,…",
+      "installs": 1937,
+      "stars": 6603,
+      "audit": "warn"
+    },
+    {
+      "source": "lllllllama/rigorpilot-skills",
+      "skill": "analyze-project",
+      "name": "analyze-project",
+      "description": "Rigor Analyze / Rigor Audit read-only skill for deep learning research repositories. Use when the user wants to read and understand a repository, inspect model structure and training or inference entrypoints, review configs and insertion points, or flag suspicious implementation patterns without mo…",
+      "installs": 1861,
+      "stars": 470,
+      "audit": "pass"
+    },
+    {
+      "source": "lllllllama/rigorpilot-skills",
+      "skill": "ai-research-explore",
+      "name": "ai-research-explore",
+      "description": "Rigor Explore compatible skill slug for meaningful and potentially novel deep learning research candidates. Use when the researcher has chosen the task family, dataset, benchmark, evaluation method, provided SOTA references, and wants candidate-only exploration on top of `current_research` with aud…",
+      "installs": 1861,
+      "stars": 470,
+      "audit": "warn"
+    },
+    {
+      "source": "lllllllama/rigorpilot-skills",
+      "skill": "safe-debug",
+      "name": "safe-debug",
+      "description": "Rigor Debug / Rigor Audit skill for deep learning research work. Use when the user pastes a traceback, terminal error, CUDA OOM, checkpoint load failure, shape mismatch, NaN loss symptom, or training failure and wants conservative diagnosis before any patching, with debug fixes clearly separated fr…",
+      "installs": 1858,
+      "stars": 470,
+      "audit": "pass"
+    },
+    {
+      "source": "vercel-labs/agent-skills",
+      "skill": "vercel-composition-patterns",
+      "name": "vercel-composition-patterns",
+      "installs": 1788,
+      "stars": 36094,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "juliusbrussee/caveman",
+      "skill": "caveman",
+      "name": "caveman",
+      "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
+      "installs": 1538,
+      "stars": 127513,
+      "audit": "pass"
+    },
+    {
+      "source": "higgsfield-ai/skills",
+      "skill": "higgsfield-generate",
+      "name": "higgsfield-generate",
+      "description": "Generate images/videos/3D assets/audio via Higgsfield AI. Defaults: GPT Image 2.6 for images, animated GIFs and SVG, Seedance 2.5 for video, Nano Banana 2 for cartoon characters, Marketing Studio for ads, Seed Audio 1.0 for audio. Use when: \"generate an image\", \"make a video\", \"animate this photo\",…",
+      "installs": 1511,
+      "stars": 2224,
+      "audit": "warn"
+    },
+    {
+      "source": "leonxlnx/taste-skill",
+      "skill": "taste-copywriting",
+      "name": "taste-copywriting",
+      "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill.",
+      "installs": 1505,
+      "stars": 131040,
+      "audit": "warn"
+    },
+    {
+      "source": "higgsfield-ai/skills",
+      "skill": "higgsfield-product-photoshoot",
+      "name": "higgsfield-product-photoshoot",
+      "description": "Generate brand-quality product images through Higgsfield product-photoshoot prompt enhancement on GPT Image 2 / gpt_image_2. Entry point for professional brand/product visuals. Use when: \"product photo\", \"studio shot\", \"lifestyle image\", \"Pinterest pin\", \"hero/banner\", \"carousel\", \"ad creative\", \"M…",
+      "installs": 1479,
+      "stars": 2224,
+      "audit": "pass"
+    },
+    {
+      "source": "higgsfield-ai/skills",
+      "skill": "higgsfield-video-explainer",
+      "name": "higgsfield-video-explainer",
+      "description": "Compatibility entry for the former video explainer skill. Use when: the user explicitly invokes higgsfield-video-explainer or continues its existing workflow. NOT for: new generic explainer requests, ads, single clips, or unrelated video edits.",
+      "installs": 1478,
+      "stars": 2224,
+      "audit": "warn"
+    },
+    {
+      "source": "prisma/skills",
+      "skill": "prisma-client-api",
+      "name": "prisma-client-api",
+      "description": "Prisma Client API reference covering model queries, filters, operators, and client methods. Use when writing database queries, using CRUD operations, filtering data, or configuring Prisma Client. Triggers on \"prisma query\", \"findMany\", \"create\", \"update\", \"delete\", \"$transaction\".",
+      "installs": 1457,
+      "stars": 87,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "nutlope/hallmark",
+      "skill": "hallmark",
+      "name": "hallmark",
+      "description": "Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in `/hallmark redesign \u003cpath\u003e`.",
+      "installs": 1435,
+      "stars": 71312,
+      "audit": "warn"
+    },
+    {
+      "source": "prisma/skills",
+      "skill": "prisma-driver-adapter-implementation",
+      "name": "prisma-driver-adapter-implementation",
+      "description": "Required reference for Prisma ORM 7 SQL driver adapter work. Use when implementing or modifying adapters, adding database drivers, or touching SqlDriverAdapter, Transaction, savepoint, result mapping, or DriverAdapterError behavior. Covers current transaction lifecycle, optional savepoint hooks, or…",
+      "installs": 1433,
+      "stars": 87,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "prisma/skills",
+      "skill": "prisma-database-setup",
+      "name": "prisma-database-setup",
+      "description": "Deprecated compatibility name for prisma-orm-setup. Use only when a user or existing integration explicitly invokes prisma-database-setup; otherwise select prisma-orm-setup.",
+      "installs": 1426,
+      "stars": 87,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "supabase/agent-skills",
+      "skill": "supabase-postgres-best-practices",
+      "name": "supabase-postgres-best-practices",
+      "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including choosing column types), schema design, migrations and declarative schema files, RL…",
+      "installs": 1421,
+      "stars": 3252,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "cathrynlavery/diagram-design",
+      "skill": "diagram-design",
+      "name": "diagram-design",
+      "installs": 1368,
+      "stars": 82875,
+      "audit": "warn"
+    },
+    {
+      "source": "iannuttall/seo",
+      "skill": "seo",
+      "name": "seo",
+      "description": "Autonomous SEO and AI search (SEO, AEO and AI SEO) for SaaS and B2B teams, run by their AI agent. A free Google Search Console MCP server and CLI that reads your real Search Console, Google Analytics, Bing Webmaster Tools, Clicky and Simple Analytics data, plus DataForSEO and Ahrefs keyword researc…",
+      "installs": 1329,
+      "stars": 691,
+      "audit": "warn"
+    },
+    {
+      "source": "obra/superpowers",
+      "skill": "systematic-debugging",
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "installs": 1271,
+      "stars": 340475,
+      "audit": "pass"
+    },
+    {
+      "source": "dietrichgebert/ponytail",
+      "skill": "ponytail",
+      "name": "ponytail",
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains ab…",
+      "installs": 1262,
+      "stars": 216066,
+      "audit": "pass"
+    },
+    {
+      "source": "supabase/agent-skills",
+      "skill": "supabase",
+      "name": "supabase",
+      "description": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in Next.js, React, SvelteKit, Astro, Remix; auth issues (login, logout, sessions, JW…",
+      "installs": 1207,
+      "stars": 3252,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "obra/superpowers",
+      "skill": "verification-before-completion",
+      "name": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "installs": 1134,
+      "stars": 340475,
+      "audit": "pass"
+    },
+    {
+      "source": "cloudflare/skills",
+      "skill": "workers-best-practices",
+      "name": "workers-best-practices",
+      "description": "Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers.",
+      "installs": 1039,
+      "stars": 3738,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "coreyhaines31/marketingskills",
+      "skill": "copywriting",
+      "name": "copywriting",
+      "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim name…",
+      "installs": 1031,
+      "stars": 67095,
+      "audit": "pass"
+    }
+  ],
+  "hot": [
+    {
+      "source": "lusor-ai/lusor",
+      "skill": "phone-tasks",
+      "name": "phone-tasks",
+      "description": "Use when handing a multi-step job on the user's iPhone or Android phone to Lusor's autonomous phone agent (lusor_agent, lusor_agent_status, lusor_agent_reply, lusor_stop), installing free apps from the App Store or Play Store, or combining agent runs with direct screen checks.",
+      "installs": 16,
+      "change": 16,
+      "stars": 264,
+      "audit": "warn"
+    },
+    {
+      "source": "lusor-ai/lusor",
+      "skill": "expedia",
+      "name": "expedia",
+      "description": "Search and compare stays in the Expedia app on Android and iPhone. Use when the task involves finding a hotel or home by destination, dates and travelers, sorting or filtering by price, rating or cancellation policy, or reading a listing's price and rating.",
+      "installs": 16,
+      "change": 16,
+      "stars": 264,
+      "audit": "warn"
+    },
+    {
+      "source": "lusor-ai/lusor",
+      "skill": "spotify",
+      "name": "spotify",
+      "description": "Open the Spotify music app on Android and iPhone to find and play music and podcasts. Use when the task involves searching for a song, artist, album, playlist or podcast, playing or pausing it, or reading the library, and to handle the start screen Spotify shows when no one is signed in.",
+      "installs": 16,
+      "change": 16,
+      "stars": 264,
+      "audit": "warn"
+    },
+    {
+      "source": "dontbesilent2025/dbskill",
+      "skill": "dbs-speed-up",
+      "name": "dbs-speed-up",
+      "description": "长任务提速并展示进度：调用后先把剩下的活拆成互不依赖的几份，在同一条消息里同时派出多个子 Agent 并行做，拆不开才串行；再在前台持续展示进度条，每个子 Agent 一条加总进度，有进展就更新，没进展也每 3 分钟报一次。用户说「太慢了」「并行做」「展示进度条」「报进度」「show progress」，或派后台 Agent 做长任务时使用；不借并行跳过需要用户确认的步骤。",
+      "installs": 2,
+      "change": 2,
+      "stars": 11779,
+      "audit": "warn"
+    },
+    {
+      "source": "social-media-skills/skills",
+      "skill": "reels-script",
+      "name": "reels-script",
+      "description": "Use to write an Instagram Reels script — a native, sound-off-first short-video script optimized for Instagram's discovery engine, built around a 3-second hook, watch-through, and sends (DM shares). Run when the user says \"Reels script,\" \"Instagram Reel,\" \"make a Reel,\" \"Reel hook,\" \"trial reel,\" or…",
+      "installs": 2,
+      "change": 2,
+      "stars": 626,
+      "audit": "pass"
+    },
+    {
+      "source": "social-media-skills/skills",
+      "skill": "instagram-growth",
+      "name": "instagram-growth",
+      "description": "Use to grow an Instagram account — the Instagram-specific growth strategy that diagnoses where growth is stuck (reach, follow-conversion, retention, or shares) and orchestrates the other skills to fix it. Run when the user says \"grow on Instagram,\" \"Instagram growth,\" \"get more followers/reach on I…",
+      "installs": 2,
+      "change": 1,
+      "stars": 626,
+      "audit": "pass"
+    },
+    {
+      "source": "insforge/insforge-skills",
+      "skill": "insforge-integrations",
+      "name": "insforge-integrations",
+      "description": "Use when wiring an external auth provider (Clerk, Auth0, WorkOS, Kinde, Stytch, Better Auth) into InsForge for JWT-based RLS, or when adding the OKX x402 payment facilitator for onchain pay-per-use billing.",
+      "installs": 2,
+      "change": 1,
+      "stars": 49,
+      "audit": "warn"
+    },
+    {
+      "source": "astral-sh/agent-plugins",
+      "skill": "uv",
+      "name": "uv",
+      "installs": 2,
+      "change": 1,
+      "stars": 329,
+      "audit": "pass"
+    },
+    {
+      "source": "arvindrk/extract-design-system",
+      "skill": "extract-design-system",
+      "name": "extract-design-system",
+      "description": "Extract design primitives from a public website and generate starter token files for your project.",
+      "installs": 2,
+      "change": 1,
+      "stars": 405,
+      "audit": "warn"
+    },
+    {
+      "source": "insforge/insforge-skills",
+      "skill": "insforge-debug",
+      "name": "insforge-debug",
+      "description": "Use when diagnosing problems in an InsForge project — reactive failures (SDK error object, HTTP 4xx/5xx, gateway timeout 502/503/504, edge function failure or timeout, login/OAuth/auth errors, RLS denial, realtime channel issues, slow query on one endpoint, edge function or Vercel deploy failure), …",
+      "installs": 2,
+      "change": 1,
+      "stars": 49,
+      "audit": "warn"
+    },
+    {
+      "source": "insforge/insforge-skills",
+      "skill": "insforge",
+      "name": "insforge",
+      "description": "Use this skill when writing app code with InsForge or @insforge/sdk: database CRUD, auth, storage uploads/storage RLS, functions, OpenRouter AI, realtime, emails, Stripe or Razorpay payments, or pointing S3-compatible tooling (aws CLI, AWS SDKs, rclone, Terraform, boto3) at InsForge Storage. Trigge…",
+      "installs": 2,
+      "change": 1,
+      "stars": 49,
+      "audit": "warn"
+    },
+    {
+      "source": "jasonjgardner/blockbench-mcp-project",
+      "skill": "blockbench-albedo-to-pbr",
+      "name": "blockbench-albedo-to-pbr",
+      "description": "Derive height, tangent-space normal and packed MER (metalness, emissive, roughness) maps from an albedo/base-color texture for Blockbench PBR materials, using PyPBR (Python) or vgpu + Dawn WebGPU (Node.js), with optional Depth Anything V2 height estimation and MER inferred from the albedo plus the …",
+      "installs": 1,
+      "change": 1,
+      "stars": 34,
+      "audit": "pass"
+    },
+    {
+      "source": "callstackincubator/agent-skills",
+      "skill": "upgrading-react-native",
+      "name": "upgrading-react-native",
+      "description": "Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and Android configuration, resolving CocoaPods and Gradle changes, and handling breaking API updates. Use when upgrading React Native, bumping RN version, …",
+      "installs": 1,
+      "change": 1,
+      "stars": 1745,
+      "official": true,
+      "audit": "warn"
+    },
+    {
+      "source": "humanlayer/skills",
+      "skill": "visual-pr",
+      "name": "visual-pr",
+      "description": "Only use when the user explicitly invokes this skill by name.",
+      "installs": 1,
+      "change": 1,
+      "stars": 6140,
+      "audit": "warn"
+    },
+    {
+      "source": "artemnovitckii/claude-animation-skills",
+      "skill": "roblox",
+      "name": "roblox",
+      "description": "Makes a Roblox-style 3D animation for a reel, with blocky game people. Soft rounded plastic, simple drawn faces, bright clean rooms and one-word white captions. The built-in scene is \"The floor is lava, at school\" - the classroom floor cracks, a kid in a blue hoodie hops desk to desk, makes the big…",
+      "installs": 1,
+      "change": 1,
+      "stars": 3193,
+      "audit": "pass"
+    },
+    {
+      "source": "hmzbo/animation-skills",
+      "skill": "wgpu-shaders",
+      "name": "wgpu-shaders",
+      "description": "Plan, code, and render native GPU shader-art motion graphics with Rust wgpu (fullscreen WGSL + time uniform, headless offscreen frames encoded to MP4). Acts as a creative director to storyboard the piece, then writes a WGSL scene against a fixed scaffold, draft-renders seconds of frames, and delive…",
+      "installs": 1,
+      "change": 1,
+      "stars": 11,
+      "audit": "pass"
+    },
+    {
+      "source": "playableintelligence/game-creator",
+      "skill": "scaffold-gateables",
+      "name": "scaffold-gateables",
+      "description": "Add gateable features to an existing browser game — skin picker, continue-after-death, bonus mode, save slots, daily challenge. Monetization-agnostic scaffolding that leaves clean hooks for any paywall, subscription, or entitlement layer. Features are scaffolded at silver and gold tiers only (bronz…",
+      "installs": 1,
+      "change": 1,
+      "stars": 406,
+      "audit": "pass"
+    },
+    {
+      "source": "artemnovitckii/claude-animation-skills",
+      "skill": "ps2",
+      "name": "ps2",
+      "description": "Makes a PlayStation-2-era game scene for a reel, like an open-world game from 2001 to 2005 on an old TV. Soft low-resolution 3D, low-poly people and cars with painted textures, neon on wet streets, thick night fog, interlace lines and a game HUD (radar, wanted stars, a button prompt, a big gold tit…",
+      "installs": 1,
+      "change": 1,
+      "stars": 3193,
+      "audit": "warn"
+    },
+    {
+      "source": "sentinelcore/roblox-skills",
+      "skill": "roblox-datastores",
+      "name": "roblox-datastores",
+      "description": "Use when implementing player data persistence in Roblox, saving/loading player stats or inventory, building leaderboards with ordered datastores, handling data migration between versions, diagnosing data loss issues, or adding auto-save and shutdown-safe data handling with DataStoreService.",
+      "installs": 1,
+      "change": 1,
+      "stars": 34,
+      "audit": "warn"
+    },
+    {
+      "source": "dotnet/skills",
+      "skill": "improve-skill-quality",
+      "name": "improve-skill-quality",
+      "description": "Diagnoses and fixes skills in the dotnet/skills repository that lose to their own baseline, fail to activate, time out, or return \"no credible improvement\". Use when an evaluation verdict is a regression or underpowered, when a skill regressed after a change, when /evaluate reports no results, or w…",
+      "installs": 1,
+      "change": 1,
+      "stars": 6592,
+      "audit": "pass"
+    },
+    {
+      "source": "101-skills/superpowers",
+      "skill": "content-repurposing",
+      "name": "content-repurposing",
+      "description": "Content atomization — turn one piece of content into many formats. Covers blog-to-thread, blog-to-carousel, podcast-to-blog, video-to-quotes, and more. Use for: content marketing, social media, multi-platform distribution, content strategy. Triggers: content repurposing, repurpose content, content …",
+      "installs": 1,
+      "change": 1,
+      "stars": 44,
+      "audit": "pass"
+    },
+    {
+      "source": "callstackincubator/agent-skills",
+      "skill": "react-native-tv-best-practices",
+      "name": "react-native-tv-best-practices",
+      "description": "Reviews React Native TV apps for focus/D-pad navigation, 10-foot UI layout, TV playback/DRM integration, low-memory TV performance, and TV accessibility. Use when building, debugging, or reviewing react-native-tvos, Expo TV, Amazon Vega/Kepler, or React Native web TV targets where the issue depends…",
+      "installs": 1,
+      "change": 1,
+      "stars": 1745,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "playableintelligence/game-creator",
+      "skill": "monetize-game",
+      "name": "monetize-game",
+      "description": "Register your game on Play.fun (OpenGameProtocol), add the browser SDK, and get a monetized play.fun URL. Use when the user says \"monetize my game\", \"add Play.fun\", \"add rewards\", \"register on Play.fun\", or \"get a play.fun URL\". Requires Play.fun MCP server for game registration.",
+      "installs": 1,
+      "change": 1,
+      "stars": 406,
+      "audit": "warn"
+    },
+    {
+      "source": "101-skills/superpowers",
+      "skill": "runway",
+      "name": "runway",
+      "description": "Generate and transform video and images with Runway models via inference.sh CLI. Models: Gen-4.5, Gen-4 Turbo, Aleph 2.0, Act-Two, Gen-4 Image, Gen-4 Image Turbo. Capabilities: text-to-video, image-to-video, 2-10s duration, video-to-video transformation with keyframe guidance, character performance…",
+      "installs": 1,
+      "change": 1,
+      "stars": 44,
+      "audit": "warn"
+    },
+    {
+      "source": "jasonjgardner/blockbench-mcp-project",
+      "skill": "blockbench-mcp-overview",
+      "name": "blockbench-mcp-overview",
+      "description": "Discover and use Blockbench MCP tools, resources, and prompts. Use for capability questions, new-project planning, mode navigation, export, display transforms, Bedrock face materials, or native armature workflows.",
+      "installs": 1,
+      "change": 1,
+      "stars": 34,
+      "audit": "warn"
+    },
+    {
+      "source": "boringmarketer/boring-marketing-skills",
+      "skill": "start-here",
+      "name": "start-here",
+      "description": "The front door of Boring Marketing Skills. Reads any business (SaaS, online, creator, agency or local) from its site and what its customers say in about 3 minutes, writes the brand files every other skill uses, and routes any marketing request to the right skill or workflow, including the local-bus…",
+      "installs": 1,
+      "change": 1,
+      "stars": 1091,
+      "audit": "warn"
+    },
+    {
+      "source": "boringmarketer/boring-marketing-skills",
+      "skill": "newsletter",
+      "name": "newsletter",
+      "description": "Write publication-ready newsletter editions, roundup, deep-dive, personal essay, curated links, news briefing, or hybrid, in the brand's voice, sourced from live pages, and informed by the list's own click data when an ESP key exists. Use it to draft an edition, pick a format, or answer newsletter …",
+      "installs": 1,
+      "change": 1,
+      "stars": 1091,
+      "audit": "warn"
+    },
+    {
+      "source": "sentinelcore/roblox-skills",
+      "skill": "roblox-remote-events",
+      "name": "roblox-remote-events",
+      "description": "Use when implementing client-server communication in Roblox, firing events between LocalScripts and Scripts, passing data across the network boundary, syncing game state, or defending against exploits that abuse RemoteEvents or RemoteFunctions.",
+      "installs": 1,
+      "change": 1,
+      "stars": 34,
+      "audit": "warn"
+    },
+    {
+      "source": "101-skills/superpowers",
+      "skill": "seo-content-brief",
+      "name": "seo-content-brief",
+      "description": "SEO content brief creation with keyword research, search intent analysis, and content structure. Covers SERP analysis, heading hierarchy, word count targets, and internal linking strategy. Use for: content briefs, SEO writing, blog strategy, content planning, keyword targeting. Triggers: seo conten…",
+      "installs": 1,
+      "change": 1,
+      "stars": 44,
+      "audit": "warn"
+    },
+    {
+      "source": "playableintelligence/game-creator",
+      "skill": "make-game",
+      "name": "make-game",
+      "description": "Use when the user wants to design, scaffold, build, or iterate on a video game — including brainstorming new game ideas, planning a gameplay loop, choosing an engine, scaffolding a project, adding features, fixing gameplay bugs, or working on assets. Triggers on phrases like \"make a game\", \"create …",
+      "installs": 1,
+      "change": 1,
+      "stars": 406,
+      "audit": "pass"
+    },
+    {
+      "source": "callstackincubator/agent-skills",
+      "skill": "assess-react-native-migration",
+      "name": "assess-react-native-migration",
+      "description": "Assesses whether and how an existing mobile product should migrate to React Native. Use when auditing one or more product repositories for migration readiness, including products whose iOS, Android, and other clients live in separate directories or repositories; choosing brownfield, greenfield, or …",
+      "installs": 1,
+      "change": 1,
+      "stars": 1745,
+      "official": true,
+      "audit": "pass"
+    },
+    {
+      "source": "artemnovitckii/claude-animation-skills",
+      "skill": "minecraft",
+      "name": "minecraft",
+      "description": "Makes a Minecraft-style blocky voxel animation for a reel. A cottage builds itself block by block on a grassy hill, about 165 blocks dropping in with a bounce, then the chimney slams in with a puff of dust, the windows light up warm, smoke rises and a big pixel-font word lands. Procedural 16x16 pix…",
+      "installs": 1,
+      "change": 1,
+      "stars": 3193,
+      "audit": "pass"
+    },
+    {
+      "source": "getcargohq/cargo-skills",
+      "skill": "cargo-connection",
+      "name": "cargo-connection",
+      "description": "Connects Cargo to the CRM, sequencer, warehouse and other tools a team already runs, checks what is connected, fixes authentication, and lists what each integration can do. Triggers: \"connect my HubSpot\", \"is Salesforce connected\", \"what integrations do you support\", \"can Cargo talk to \u003ctool\u003e\", \"wh…",
+      "installs": 1,
+      "change": 1,
+      "stars": 27,
+      "audit": "pass"
+    },
+    {
+      "source": "evloghq/evlog",
+      "skill": "build-audit-logs",
+      "name": "build-audit-logs",
+      "description": "Build or review audit trails in TypeScript/JavaScript apps using evlog (pipelines, typed actions, denials, retention, compliance-style reviews). For application code, not for extending the evlog package.",
+      "installs": 1,
+      "change": 1,
+      "stars": 1976,
+      "audit": "warn"
+    },
+    {
+      "source": "mukul975/anthropic-cybersecurity-skills",
+      "skill": "analyzing-network-traffic-of-malware",
+      "name": "analyzing-network-traffic-of-malware",
+      "description": "'Analyzes network traffic generated by malware during sandbox execution",
+      "installs": 1,
+      "change": 1,
+      "stars": 37745,
+      "audit": "pass"
+    },
+    {
+      "source": "hmzbo/animation-skills",
+      "skill": "gsap-motion",
+      "name": "gsap-motion",
+      "description": "Plan, code, and render web motion graphics with GSAP (paused master timelines seeked deterministically per frame, captured headlessly to MP4). Acts as a creative director to storyboard the piece, then writes timeline-driven scenes, draft-steps frames, and delivers a 1080p MP4 path (plus the live we…",
+      "installs": 1,
+      "change": 1,
+      "stars": 11,
+      "audit": "warn"
+    },
+    {
+      "source": "dotnet/skills",
+      "skill": "dotnet-pinvoke",
+      "name": "dotnet-pinvoke",
+      "description": "Correctly call native (C/C++) libraries from .NET using P/Invoke and LibraryImport. Covers function signatures, string marshalling, memory lifetime, SafeHandle, and cross-platform patterns. USE FOR: writing new P/Invoke or LibraryImport declarations, reviewing or debugging existing native interop c…",
+      "installs": 1,
+      "change": 1,
+      "stars": 6592,
+      "audit": "pass"
+    },
+    {
+      "source": "getcargohq/cargo-skills",
+      "skill": "cargo-analytics",
+      "name": "cargo-analytics",
+      "description": "Gets results out of Cargo and measures what ran: downloads run outputs, exports a segment or model to CSV or JSON, and counts successes and errors. Triggers: \"download the results\", \"export this to CSV\", \"give me the file\", \"how many succeeded\", \"what is my error rate\", \"send me the enriched list\",…",
+      "installs": 1,
+      "change": 1,
+      "stars": 27,
+      "audit": "pass"
+    },
+    {
+      "source": "daymade/claude-code-skills",
+      "skill": "pdf-to-html",
+      "name": "pdf-to-html",
+      "description": "Converts a PDF into one self-contained, readable HTML file that preserves images, tables, charts and reading order — optionally translating it into another language while keeping every figure. Uses structured extraction (PyMuPDF), font-size-driven layout, compressed base64-inlined images (a single …",
+      "installs": 1,
+      "change": 1,
+      "stars": 1574,
+      "audit": "pass"
+    },
+    {
+      "source": "getcargohq/cargo-skills",
+      "skill": "cargo-hosting",
+      "name": "cargo-hosting",
+      "description": "Puts things on the internet from Cargo: deploys web apps (Vite and other static frameworks) and serverless workers that answer HTTP requests, manages their deployments, env vars and secrets, runs a worker locally, and adds custom domains. Triggers: \"build me a dashboard for this\", \"host this app\", …",
+      "installs": 1,
+      "change": 1,
+      "stars": 27,
+      "audit": "pass"
+    },
+    {
+      "source": "jasonjgardner/blockbench-mcp-project",
+      "skill": "blockbench-hytale",
+      "name": "blockbench-hytale",
+      "description": "Create Hytale models and animations through Blockbench MCP. Use for character/attachment or prop formats, UV density, stretch, quads, shading, attachment pieces, and visibility keyframes. Requires the Hytale Models plugin.",
+      "installs": 1,
+      "change": 1,
+      "stars": 34,
+      "audit": "warn"
+    },
+    {
+      "source": "hmzbo/animation-skills",
+      "skill": "motion-canvas",
+      "name": "motion-canvas",
+      "description": "Plan, code, and render polished explanatory videos with Motion Canvas v3 (TypeScript generators rendered to MP4). Acts as a creative director to storyboard the video, then writes idiomatic scene TSX, typechecks, draft-renders a frame range headlessly, and delivers a 1080p MP4 path. Use for math exp…",
+      "installs": 1,
+      "change": 1,
+      "stars": 11,
+      "audit": "pass"
+    },
+    {
+      "source": "mizchi/explainer",
+      "skill": "first-reader",
+      "name": "first-reader",
+      "description": "Beta readers for any draft, run by simulating how a real reader experiences it, moment by moment. A skim gate, a no-lookahead timed read producing an attention transcript with quit points, a recall test of what a reader remembers the next day, and a trust ledger of the implied author. Use when the …",
+      "installs": 1,
+      "change": 1,
+      "stars": 476,
+      "audit": "pass"
+    },
+    {
+      "source": "rorkai/app-store-connect-cli-skills",
+      "skill": "asc-crash-triage",
+      "name": "asc-crash-triage",
+      "description": "Triage TestFlight crashes, beta feedback, and performance diagnostics using asc. Use when the user asks about TF crashes, TestFlight crash reports, beta tester feedback, app hangs, disk writes, launch diagnostics, or wants a crash summary for a build or app.",
+      "installs": 1,
+      "change": 1,
+      "stars": 1196,
+      "audit": "warn"
+    },
+    {
+      "source": "chainbase-labs/agentkey",
+      "skill": "agentkey",
+      "name": "agentkey",
+      "description": "PROACTIVELY use whenever the user needs data outside your training set or requires a live network call — web search, URL scraping, news, social media (any platform), market prices (crypto/stocks/FX), on-chain data, e-commerce product data, business/company data, weather, travel (flights/hotels). Th…",
+      "installs": 1,
+      "change": 1,
+      "stars": 689,
+      "audit": "warn"
+    },
+    {
+      "source": "mksglu/context-mode",
+      "skill": "ctx-stats",
+      "name": "ctx-stats",
+      "description": "Show how much context context-mode saved, as a detailed report.",
+      "installs": 1,
+      "change": 1,
+      "stars": 42535,
+      "audit": "pass"
+    },
+    {
+      "source": "social-media-skills/skills",
+      "skill": "ai-voiceover",
+      "name": "ai-voiceover",
+      "description": "The AI narration / voiceover mini-skill (ElevenLabs-led). Use when someone wants an \"AI voiceover,\" \"narration,\" \"text-to-speech for a video,\" \"voice for my Reel/Short/explainer,\" \"clone my voice,\" or to \"dub a video into other languages.\" Picks the voice and model, writes for the ear, and directs …",
+      "installs": 1,
+      "change": 1,
+      "stars": 626,
+      "audit": "pass"
+    },
+    {
+      "source": "boringmarketer/boring-marketing-skills",
+      "skill": "direct-response-copy",
+      "name": "direct-response-copy",
+      "description": "Write copy that converts (landing pages, sales pages, emails, ads, headlines, CTAs) in the customer's own words, matched to the ad or email that sends the traffic. A claim gate keeps every shipped line to verified facts (stronger ideas go on a To make this true list), and a private score-and-rewrit…",
+      "installs": 1,
+      "change": 1,
+      "stars": 1091,
+      "audit": "warn"
+    },
+    {
+      "source": "mukul975/anthropic-cybersecurity-skills",
+      "skill": "analyzing-android-malware-with-apktool",
+      "name": "analyzing-android-malware-with-apktool",
+      "description": "Perform static analysis of Android APK malware using apktool for resource decompilation, jadx for Java source recovery, and androguard for manifest inspection, dangerous permission-combination detection, and identification of obfuscated code, dynamic code loading, and reflection-based API calls. Us…",
+      "installs": 1,
+      "change": 1,
+      "stars": 37745,
+      "audit": "warn"
+    },
+    {
+      "source": "sentinelcore/roblox-skills",
+      "skill": "roblox-performance",
+      "name": "roblox-performance",
+      "description": "Use when optimizing a Roblox game for better frame rates, reducing lag, improving server or client performance, diagnosing FPS drops, handling large worlds, or when asked about streaming, draw calls, object pooling, LOD, MicroProfiler, or expensive loop operations.",
+      "installs": 1,
+      "change": 1,
+      "stars": 34,
+      "audit": "warn"
+    }
+  ]
+}
